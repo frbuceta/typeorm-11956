@@ -1,0 +1,19 @@
+{
+  "name": "typeorm-11956",
+  "version": "0.0.1",
+  "scripts": {
+    "watch": "tsc -w",
+    "build": "tsc",
+    "start": "npm run build && node dist/app.js",
+    "typeorm": "./node_modules/.bin/typeorm"
+  },
+  "dependencies": {
+    "reflect-metadata": "^0.2.2",
+    "sql.js": "^1.13.0",
+    "typeorm": "^0.3.28"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.13",
+    "typescript": "^5.9.3"
+  }
+}
